@@ -1,0 +1,1 @@
+- A blog post describing the investigation around bringing Elm code compilation in the browser through the use of service workers and https://github.com/lukewestby/browser-elm-compiler 
